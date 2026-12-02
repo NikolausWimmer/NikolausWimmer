@@ -1,87 +1,194 @@
-
 <!DOCTYPE html>
 <html lang="de">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nikolaus Wimmer – Externer Lehrender</title>
-    <style>
-        body { font-family: 'Segoe UI', Tahoma, sans-serif; margin: 0; padding: 0; background: #fff; color: #1a1a1a; }
-        header, footer { background: #002f5f; color: #fff; padding: 20px; text-align: center; }
-        nav { background: #e6e6e6; padding: 10px; text-align: center; }
-        nav a { margin: 0 15px; text-decoration: none; color: #002f5f; font-weight: bold; }
-        main { max-width: 900px; margin: auto; padding: 40px 20px; }
-        h1 { color: #fff; }  
-        h2 { color: #002f5f; }
-        ul { padding-left: 20px; }
-        .portrait { max-width: 180px; float: right; margin: 0 0 20px 20px; border-radius: 8px; }
-        a { color: #002f5f; }
-        a:hover { text-decoration: underline; }
-  blockquote {
-    border-left: 3px solid #002f5f;
-    margin: 1.2em 0;
-    padding: 0.4em 0.8em;
-    background-color: #fcfcfc; /* Heller als #f9f9f9 */
-    font-style: italic;
-    color: #333;
-  }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nikolaus Wimmer – Externer Lehrender</title>
+  <meta name="description" content="Nikolaus Wimmer, BA BA MA – Externer Lehrender für Statistik und empirische Sozialforschung an der Universität Wien und der Hochschule Burgenland.">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nikolaus Wimmer – Externer Lehrender">
+  <meta property="og:description" content="Statistik, quantitative Methoden und Forschungspraxis – verständlich vermittelt.">
+  <link rel="alternate" hreflang="en" href="index_en.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>Nikolaus Wimmer, BA BA MA</h1>
-        <p>Externer Lehrender für Statistik & empirische Sozialforschung</p>
-    </header>
-    <nav>
-        <a href="index.html">Start</a>
+  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="site-head">
+    <div class="wrap">
+      <a class="wordmark" href="index.html">Nikolaus Wimmer</a>
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="index.html" aria-current="page">Start</a>
         <a href="lebenslauf.html">Lebenslauf</a>
         <a href="downloads.html">Downloads</a>
-        <span style="float:right;">Sprache: <a href="index.html">DE</a> | <a href="index_en.html">EN</a></span>
-    </nav>
-    <main>
-        <img src="portrait.jpg" alt="Porträt Nikolaus Wimmer" class="portrait">
-        <h2>Kurzprofil</h2>
-        <p>Erfahrener Lehrender im Bereich Statistik, quantitativer Methoden und Forschungspraxis. Aktuell an der Universität Wien tätig, mit Fokus auf angewandte Datenanalyse und forschungspraktische Ausbildung von Studierenden.</p>
-        
+        <span class="lang" aria-label="Sprache">
+          <a href="index.html" hreflang="de" aria-current="true">DE</a>
+          <a href="index_en.html" hreflang="en">EN</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div>
+          <p class="chip">Externer Lehrender an der Universität Wien und der Hochschule Burgenland</p>
+          <h1><span>Nikolaus</span><span>Wimmer</span><span class="degrees">BA BA MA</span></h1>
+          <p class="lead">Ich unterrichte Statistik, quantitative Methoden und Forschungspraxis – mit echten Datensätzen, klarer Struktur und viel Raum für Fragen.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#kursangebot">Kursangebot ansehen</a>
+            <a class="btn" href="#kontakt">Kontakt aufnehmen</a>
+          </div>
+        </div>
+
+        <div class="plot-card">
+          <p class="plot-title" id="plot-title">Mehr Übung, mehr Punkte? Probier es aus.</p>
+          <svg id="plot" role="group" aria-labelledby="plot-title" focusable="false"></svg>
+          <div class="plot-foot">
+            <div class="readout">
+              <output id="plot-eq" aria-label="Regressionsgleichung"></output>
+              <output id="plot-r" aria-label="Korrelationskoeffizient"></output>
+            </div>
+            <button type="button" class="plot-reset" id="plot-reset">Zurücksetzen</button>
+          </div>
+          <p class="plot-hint">Ziehe die Punkte: Ein einzelner Ausreißer reicht, um die Regressionsgerade zu kippen.</p>
+          <p class="sr-only" id="plot-live" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="profil">
+      <div class="wrap about">
+        <img class="portrait" src="portrait.jpg" width="720" height="900" alt="Porträt von Nikolaus Wimmer">
+        <div>
+          <h2>Kurzprofil</h2>
+          <p>Erfahrener Lehrender im Bereich Statistik, quantitativer Methoden und Forschungspraxis. Aktuell an der Universität Wien und der Hochschule Burgenland tätig, mit Fokus auf angewandte Datenanalyse und forschungspraktische Ausbildung von Studierenden.</p>
+          <ul class="skills">
+            <li>Grundlagen der empirischen Sozialforschung</li>
+            <li>Quantitative Methoden und Studiendesign</li>
+            <li>Deskriptive und Inferenzstatistik mit R und SPSS</li>
+            <li>Datenanalyse anhand realer Projekte und Datensätze</li>
+            <li>Forschungspraxis von der Fragestellung bis zur Präsentation wissenschaftlicher Arbeiten</li>
+            <li>Präsenz- und Distance-Learning-Formate, digitale Lehre</li>
+          </ul>
+          <ul class="tools" aria-label="Software und Plattformen">
+            <li>R</li>
+            <li>SPSS</li>
+            <li>Moodle</li>
+            <li>MS Teams</li>
+            <li>Zoom</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section flush-top" id="kursangebot">
+      <div class="wrap">
         <h2>Kursangebot</h2>
-        <ul>
-            <li><strong>Quantitative Methoden:</strong> Studiendesign, Hypothesenbildung, Erhebungsverfahren</li>
-            <li><strong>Statistik und Datenanalyse:</strong> Deskriptive & Inferenzstatistik mit R und SPSS</li>
-            <li><strong>Forschungspraxis:</strong> Entwicklung eigener Fragestellungen, Datenerhebung, Ergebnispräsentation</li>
-        </ul>
+        <table class="courses">
+          <thead>
+            <tr>
+              <th scope="col">Kurs</th>
+              <th scope="col">Inhalte</th>
+              <th scope="col">Leistungsnachweis</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Quantitative Methoden</th>
+              <td data-label="Inhalte">Einführung in empirische Forschung, Hypothesenbildung, Studiendesign, Erhebungsverfahren</td>
+              <td data-label="Leistungsnachweis">Kurze Hausübungen, Midterm-Kurztest, Abschlussprojekt</td>
+            </tr>
+            <tr>
+              <th scope="row">Statistik</th>
+              <td data-label="Inhalte">Deskriptive Statistik, Inferenzstatistik, Anwendung in R und SPSS, Analyse realer Datensätze</td>
+              <td data-label="Leistungsnachweis">Online-Quizzes, Anwendungscases, Projektbericht</td>
+            </tr>
+            <tr>
+              <th scope="row">Forschungspraxis</th>
+              <td data-label="Inhalte">Entwicklung eigener Forschungsfragen, Datenerhebung, Dateninterpretation, Präsentation wissenschaftlicher Ergebnisse</td>
+              <td data-label="Leistungsnachweis">Begleitende Projektarbeit, Peer-Review, Abschlusspräsentation</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
 
+    <section class="section band" id="lehrphilosophie">
+      <div class="wrap">
         <h2>Lehrphilosophie</h2>
-        <p>Ich glaube an klare Struktur, verständliche Sprache und das aktive Einbeziehen der Studierenden. Meine Lehre verbindet theoretische Fundierung mit praktischer Anwendbarkeit – immer mit dem Ziel, Forschungskompetenz aufzubauen und kritisches Denken zu fördern.</p>
+        <div class="band-grid">
+          <p class="statement">Klare Struktur, verständliche Sprache und aktive Einbindung der Studierenden – damit aus Theorie Forschungskompetenz und kritisches Denken wird.</p>
+          <ul class="principles">
+            <li>Klare, strukturierte Aufbereitung komplexer Inhalte</li>
+            <li>Anwendungsorientiertes Lernen durch Praxisbeispiele</li>
+            <li>Förderung von eigenständigem, kritisch reflektiertem Arbeiten</li>
+            <li>Transparente Leistungsbeurteilung durch strukturierte Bewertungsraster</li>
+            <li>Persönliche Betreuung und motivierende Lernatmosphäre</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
+    <section class="section" id="feedback">
+      <div class="wrap">
         <h2>Feedback von Studierenden</h2>
-        <blockquote>
-          <p>„Sehr gut gemacht. Die Einheiten waren sehr gut strukturiert und der Umfang an Information pro Einheit war gut eingeteilt.“</p>
-        </blockquote>
-        <blockquote>
-          <p>„Sehr sympathischer Vortragender, engagiert und guter sense of humour.“</p>
-        </blockquote>
-        <blockquote>
-          <p>„An sich nicht so ein super exciting Thema, aber sehr, sehr gut aufbereitet. War interessant, sympathisch und gut gemacht. Beste LV-Leitung im Studium bis jetzt.“</p>
-        </blockquote>
+        <div class="quotes">
+          <blockquote class="quote quote-1">
+            <p>„Sehr gut gemacht. Die Einheiten waren sehr gut strukturiert und der Umfang an Information pro Einheit war gut eingeteilt.“</p>
+          </blockquote>
+          <blockquote class="quote quote-2">
+            <p>„Sehr sympathischer Vortragender, engagiert und guter sense of humour.“</p>
+          </blockquote>
+          <blockquote class="quote quote-3">
+            <p>„An sich nicht so ein super exciting Thema, aber sehr, sehr gut aufbereitet. War interessant, sympathisch und gut gemacht. Beste LV-Leitung im Studium bis jetzt.“</p>
+          </blockquote>
+        </div>
+      </div>
+    </section>
 
+    <section class="section contact" id="kontakt">
+      <div class="wrap contact-grid">
+        <div>
+          <h2>Kontakt</h2>
+          <p>Fragen zu Lehrveranstaltungen oder Lehraufträgen? Ich freue mich über Ihre Nachricht.</p>
+          <a class="mail" href="mailto:nikolaus.wimmer42@gmail.com">nikolaus.wimmer42@gmail.com</a>
+        </div>
+        <dl class="facts">
+          <div>
+            <dt>Telefon</dt>
+            <dd><a href="tel:+4369910162424">+43 699 10162424</a></dd>
+          </div>
+          <div>
+            <dt>Ort</dt>
+            <dd>Wien / Langenzersdorf</dd>
+          </div>
+          <div>
+            <dt>Profile</dt>
+            <dd>
+              <ul class="socials">
+                <li><a href="https://at.linkedin.com/in/nikolaus-wimmer-76a3b0201" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 2H3.55A1.54 1.54 0 002 3.53v16.94A1.54 1.54 0 003.55 22h16.89A1.54 1.54 0 0022 20.47V3.53A1.54 1.54 0 0020.45 2zM8.47 19.13H5.6V9h2.87zm-1.43-11a1.67 1.67 0 111.66-1.67 1.66 1.66 0 01-1.66 1.67zM19.13 19.13h-2.87v-4.87c0-1.16-.02-2.66-1.62-2.66-1.63 0-1.88 1.27-1.88 2.57v4.96H9.89V9h2.75v1.38h.04a3 3 0 012.69-1.48c2.88 0 3.41 1.9 3.41 4.37v5.86z"/></svg>LinkedIn</a></li>
+                <li><a href="https://bsky.app/profile/nikolauswmr.bsky.social" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 01-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></svg>Bluesky</a></li>
+                <li><a href="https://github.com/NikolausWimmer" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 015.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0023.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>GitHub</a></li>
+              </ul>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
 
-     <h2>Kontakt</h2>
-<p>E-Mail: <a href="mailto:nikolaus.wimmer42@gmail.com">nikolaus.wimmer42@gmail.com</a></p>
-<p>Telefon: <a href="tel:+4369910162424">+43 699 10162424</a></p>
-<p>GitHub: <a href="https://github.com/NikolausWimmer" target="_blank">NikolausWimmer</a></p>
-<p>
-  <svg width="16" height="16" style="vertical-align: middle;" viewBox="0 0 24 24" fill="#0A66C2"><path d="M20.45 2H3.55A1.54 1.54 0 002 3.53v16.94A1.54 1.54 0 003.55 22h16.89A1.54 1.54 0 0022 20.47V3.53A1.54 1.54 0 0020.45 2zM8.47 19.13H5.6V9h2.87zm-1.43-11a1.67 1.67 0 111.66-1.67 1.66 1.66 0 01-1.66 1.67zM19.13 19.13h-2.87v-4.87c0-1.16-.02-2.66-1.62-2.66-1.63 0-1.88 1.27-1.88 2.57v4.96H9.89V9h2.75v1.38h.04a3 3 0 012.69-1.48c2.88 0 3.41 1.9 3.41 4.37v5.86z"/></svg>
-  <a href="https://at.linkedin.com/in/nikolaus-wimmer-76a3b0201" target="_blank">LinkedIn</a>
-</p>
-<p>
-  <svg width="16" height="16" style="vertical-align: middle;" viewBox="0 0 512 512" fill="#0085FF"><path d="M453.6 295.5c-6.6 6.3-14.4 11.3-23.2 14.7-3.4 1.3-6.9-2.1-5.5-5.5 7.7-19.5 11.3-40.8 10.3-62.2-1.7-37.1-16.4-71.9-43.7-99.4-27.4-27.6-63.2-42.4-101.3-43.3-38.3-.9-74.5 12.6-102.8 38.3-28.5 25.9-44.5 60.7-47.6 98.8-1.9 23.8 2.1 47.6 11.5 69.4 2 4.6-2.7 8.8-7 6.5-25.1-13.1-43.8-34.2-54.7-60.6C26.1 232 31.7 178 66.3 138.3c37.6-42.2 97.4-63.2 154.4-55.1 46.4 6.6 89.7 30.8 119.3 66.9 29.6 36.2 44.5 82.2 40.9 128.3-1.7 21.6-6.7 42.7-14.6 62.3-1.5 3.5-5.9 4.3-8.7 1.7z"/></svg>
-  <a href="https://bsky.app/profile/nikolauswmr.bsky.social" target="_blank">Bluesky</a>
-</p>
-<p>Ort: Wien / Langenzersdorf</p>
+  <footer class="site-foot">
+    <div class="wrap">
+      <p>&copy; 2026 Nikolaus Wimmer</p>
+      <p>Externer Lehrender, Universität Wien und Hochschule Burgenland</p>
+    </div>
+  </footer>
 
-    </main>
-    <footer>
-        <p>&copy; 2025 Nikolaus Wimmer</p>
-    </footer>
+  <script src="plot.js" defer></script>
 </body>
 </html>

@@ -1,94 +1,72 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Downloads – Nikolaus Wimmer</title>
-  <style>
-    body {
-      font-family: 'Segoe UI', Tahoma, sans-serif;
-      margin: 0;
-      padding: 0;
-      background: #fff;
-      color: #1a1a1a;
-    }
-    header, footer {
-      background: #002f5f;
-      color: #fff;
-      padding: 20px;
-      text-align: center;
-    }
-    nav {
-      background: #e6e6e6;
-      padding: 10px;
-      text-align: center;
-    }
-    nav a {
-      margin: 0 15px;
-      text-decoration: none;
-      color: #002f5f;
-      font-weight: bold;
-    }
-    main {
-      max-width: 900px;
-      margin: auto;
-      padding: 40px 20px;
-    }
-    h1, h2 {
-      color: #002f5f;
-    }
-    ul {
-      padding-left: 20px;
-    }
-    .media-block {
-      border-left: 3px solid #002f5f;
-      padding-left: 15px;
-      margin: 1.5em 0;
-    }
-    .media-block a {
-      color: #002f5f;
-      font-weight: bold;
-      text-decoration: none;
-    }
-    .media-block a:hover {
-      text-decoration: underline;
-    }
-    .media-description {
-      color: #555;
-    }
-  </style>
+  <meta name="description" content="Lehrportfolio als PDF und Erwähnungen in Medien – Nikolaus Wimmer, Externer Lehrender.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="alternate" hreflang="en" href="downloads_en.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Downloads</h1>
-  </header>
-  <nav>
-    <a href="index.html">Start</a>
-    <a href="lebenslauf.html">Lebenslauf</a>
-    <a href="downloads.html">Downloads</a>
-    <span style="float:right;">Sprache: <a href="index.html">DE</a> | <a href="index_en.html">EN</a></span>
-  </nav>
-  <main>
-    <h2>Dokumente</h2>
-    <ul>
-      <li><a href="WIMMER_Portfolio.pdf" target="_blank">Portfolio als PDF ansehen</a></li>
-    </ul>
+  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
 
-    <h2>Erwähnungen & Medien</h2>
-
-    <div class="media-block">
-      <p>
-        <a href="https://blog.univie.ac.at/humans-of-university-of-vienna/humans-of-univie-nikolaus-zwischen-fake-news-und-internet-culture/" target="_blank">
-          Humans of Uni Wien: Nikolaus – zwischen Fake News und Internet Culture
-        </a><br/>
-        <span class="media-description">
-          Universität Wien Blog (2022) – Persönliches Porträt über Lehre, Forschung und Internetphänomene
+  <header class="site-head">
+    <div class="wrap">
+      <a class="wordmark" href="index.html">Nikolaus Wimmer</a>
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="index.html">Start</a>
+        <a href="lebenslauf.html">Lebenslauf</a>
+        <a href="downloads.html" aria-current="page">Downloads</a>
+        <span class="lang" aria-label="Sprache">
+          <a href="downloads.html" hreflang="de" aria-current="true">DE</a>
+          <a href="downloads_en.html" hreflang="en">EN</a>
         </span>
-      </p>
+      </nav>
     </div>
+  </header>
+
+  <main id="inhalt">
+    <section class="page-head">
+      <div class="wrap">
+        <h1>Downloads</h1>
+        <p>Das Lehrportfolio zum Mitnehmen und Erwähnungen in Medien.</p>
+      </div>
+    </section>
+
+    <section class="section tight-top">
+      <div class="wrap">
+        <div class="group">
+          <h2>Dokumente</h2>
+          <div class="dl-card">
+            <img src="portfolio-vorschau-1.jpg" width="497" height="702" alt="Vorschau der ersten Seite des Lehrportfolios" loading="lazy">
+            <div>
+              <h3>Lehrportfolio</h3>
+              <p>Kurzprofil, Lehrkompetenzen, Lehrphilosophie und Semesterübersicht der Lehrveranstaltungen auf zwei Seiten.</p>
+              <a class="btn btn-primary" href="WIMMER_Portfolio.pdf" target="_blank" rel="noopener">Portfolio als PDF ansehen</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="group">
+          <h2>Erwähnungen und Medien</h2>
+          <div class="mention">
+            <a href="https://blog.univie.ac.at/humans-of-university-of-vienna/humans-of-univie-nikolaus-zwischen-fake-news-und-internet-culture/" target="_blank" rel="noopener">Humans of Uni Wien: Nikolaus – zwischen Fake News und Internet Culture</a>
+            <p>Universität Wien Blog (2022) – Persönliches Porträt über Lehre, Forschung und Internetphänomene</p>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer>
-    <p>&copy; 2025 Nikolaus Wimmer</p>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <p>&copy; 2026 Nikolaus Wimmer</p>
+      <p>Externer Lehrender, Universität Wien und Hochschule Burgenland</p>
+    </div>
   </footer>
 </body>
 </html>
