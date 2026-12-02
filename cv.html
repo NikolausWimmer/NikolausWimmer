@@ -1,180 +1,144 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CV – Nikolaus Wimmer</title>
-  <style>
-    body {
-      font-family: 'Segoe UI', Tahoma, sans-serif;
-      margin: 0;
-      padding: 0;
-      background: #fff;
-      color: #1a1a1a;
-    }
-    header, footer {
-      background: #002f5f;
-      color: #fff;
-      padding: 20px;
-      text-align: center;
-    }
-    nav {
-      background: #e6e6e6;
-      padding: 10px;
-      text-align: center;
-    }
-    nav a {
-      margin: 0 15px;
-      text-decoration: none;
-      color: #002f5f;
-      font-weight: bold;
-    }
-    nav span {
-      float: right;
-    }
-    main {
-      max-width: 900px;
-      margin: auto;
-      padding: 40px 20px;
-    }
-    h1, h2 {
-      color: #002f5f;
-      border-bottom: 1px solid #ccc;
-      padding-bottom: 5px;
-    }
-    .cv-entry {
-      display: flex;
-      border-left: 3px solid #002f5f;
-      padding: 10px 0 10px 15px;
-      margin: 20px 0;
-    }
-    .cv-date {
-      width: 150px;
-      font-weight: bold;
-      color: #555;
-      flex-shrink: 0;
-    }
-    .cv-details {
-      flex-grow: 1;
-    }
-    .cv-details strong {
-      display: block;
-      font-size: 1.05em;
-      margin-bottom: 4px;
-    }
-    .cv-section {
-      margin-top: 40px;
-    }
-  </style>
+  <meta name="description" content="Curriculum vitae of Nikolaus Wimmer, BA BA MA – External lecturer at the University of Vienna and Hochschule Burgenland.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="alternate" hreflang="de" href="lebenslauf.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Curriculum Vitae</h1>
+  <a class="skip" href="#content">Skip to content</a>
+
+  <header class="site-head">
+    <div class="wrap">
+      <a class="wordmark" href="index_en.html">Nikolaus Wimmer</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index_en.html">Home</a>
+        <a href="cv.html" aria-current="page">CV</a>
+        <a href="downloads_en.html">Downloads</a>
+        <span class="lang" aria-label="Language">
+          <a href="lebenslauf.html" hreflang="de">DE</a>
+          <a href="cv.html" hreflang="en" aria-current="true">EN</a>
+        </span>
+      </nav>
+    </div>
   </header>
-  <nav>
-    <a href="index_en.html">Home</a>
-    <a href="cv.html">CV</a>
-    <a href="downloads_en.html">Downloads</a>
-    <span>Language: <a href="index.html">DE</a> | <a href="index_en.html">EN</a></span>
-  </nav>
-  <main>
-    <div class="cv-section">
-      <h2>Professional Experience</h2>
 
-      <div class="cv-entry">
-        <div class="cv-date">since 05/2025</div>
-        <div class="cv-details">
-          <strong>Press Officer</strong>
-          Federation of Austrian Social Security Institutions<br/>
-          Strategic communication & media relations
+  <main id="content">
+    <section class="page-head">
+      <div class="wrap">
+        <h1>Curriculum Vitae</h1>
+        <p>Teaching, research and education.</p>
+      </div>
+    </section>
+
+    <section class="section tight-top">
+      <div class="wrap">
+        <div class="group">
+          <h2>Professional experience</h2>
+          <ol class="timeline">
+            <li class="entry now">
+              <time>WS 2026/27</time>
+              <div>
+                <h3>External Lecturer</h3>
+                <p class="org">Hochschule Burgenland</p>
+                <p>Research methods practical course</p>
+              </div>
+            </li>
+            <li class="entry now">
+              <time>since 2024</time>
+              <div>
+                <h3>External Lecturer</h3>
+                <p class="org">University of Vienna</p>
+                <p>Statistics, Quantitative Methods, Research Practice</p>
+              </div>
+            </li>
+            <li class="entry">
+              <time>2024–2025</time>
+              <div>
+                <h3>Blue Book Trainee</h3>
+                <p class="org">European Commission – Research Executive Agency (REA)</p>
+                <p>Science and research communication, Horizon Europe</p>
+              </div>
+            </li>
+            <li class="entry">
+              <time>2020–2024</time>
+              <div>
+                <h3>Research Assistant</h3>
+                <p class="org">University of Vienna – Political Communication</p>
+                <p>Quantitative research and teaching support</p>
+              </div>
+            </li>
+            <li class="entry">
+              <time>2020–2021</time>
+              <div>
+                <h3>Junior Marketing Manager</h3>
+                <p class="org">iamstudent.at / iamstudent.de</p>
+                <p>Social media, community management, campaign development</p>
+              </div>
+            </li>
+            <li class="entry">
+              <time>2016–2019</time>
+              <div>
+                <h3>Various internships and military service</h3>
+                <p class="org">Austrian Association of Municipalities, Austrian Postal Service and CBRN Defense Command</p>
+                <p>Communication, editing, public affairs</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="group">
+          <h2>Education</h2>
+          <ol class="timeline">
+            <li class="entry">
+              <time>2021–2024</time>
+              <div>
+                <h3>MA Communication Studies</h3>
+                <p class="org">University of Vienna</p>
+                <p>with distinction</p>
+              </div>
+            </li>
+            <li class="entry">
+              <time>2017–2021</time>
+              <div>
+                <h3>BA Communication Studies</h3>
+                <p class="org">University of Vienna</p>
+                <p>with distinction</p>
+              </div>
+            </li>
+            <li class="entry">
+              <time>2017–2020</time>
+              <div>
+                <h3>BA Political Science</h3>
+                <p class="org">University of Vienna</p>
+                <p>with distinction</p>
+              </div>
+            </li>
+            <li class="entry">
+              <time>Matura</time>
+              <div>
+                <h3>BG Berta von Suttner (Schulschiff)</h3>
+                <p class="org">Vienna</p>
+                <p>with distinction</p>
+              </div>
+            </li>
+          </ol>
         </div>
       </div>
-
-      <div class="cv-entry">
-        <div class="cv-date">since 2024</div>
-        <div class="cv-details">
-          <strong>External Lecturer</strong>
-          University of Vienna<br/>
-          Statistics, Quantitative Methods, Research Practice
-        </div>
-      </div>
-
-      <div class="cv-entry">
-        <div class="cv-date">2024–2025</div>
-        <div class="cv-details">
-          <strong>Blue Book Trainee</strong>
-          European Commission – Research Executive Agency (REA)<br/>
-          Science & research communication, Horizon Europe
-        </div>
-      </div>
-
-      <div class="cv-entry">
-        <div class="cv-date">2020–2024</div>
-        <div class="cv-details">
-          <strong>Research Assistant</strong>
-          University of Vienna – Political Communication<br/>
-          Quantitative research & teaching support
-        </div>
-      </div>
-
-      <div class="cv-entry">
-        <div class="cv-date">2020–2021</div>
-        <div class="cv-details">
-          <strong>Junior Marketing Manager</strong>
-          iamstudent.at / iamstudent.de<br/>
-          Social media, community management, campaign development
-        </div>
-      </div>
-
-      <div class="cv-entry">
-        <div class="cv-date">2016–2019</div>
-        <div class="cv-details">
-          <strong>Various Internships & Military Service</strong>
-          Austrian Association of Municipalities, Austrian Postal Service & CBRN Defense Command<br/>
-          Communication, editing, public affairs
-        </div>
-      </div>
-    </div>
-
-    <div class="cv-section">
-      <h2>Education</h2>
-
-      <div class="cv-entry">
-        <div class="cv-date">2021–2024</div>
-        <div class="cv-details">
-          <strong>MA Communication Studies</strong>
-          University of Vienna – with distinction
-        </div>
-      </div>
-
-      <div class="cv-entry">
-        <div class="cv-date">2017–2021</div>
-        <div class="cv-details">
-          <strong>BA Communication Studies</strong>
-          University of Vienna – with distinction
-        </div>
-      </div>
-
-      <div class="cv-entry">
-        <div class="cv-date">2017–2020</div>
-        <div class="cv-details">
-          <strong>BA Political Science</strong>
-          University of Vienna – with distinction
-        </div>
-      </div>
-
-      <div class="cv-entry">
-        <div class="cv-date">Matura</div>
-        <div class="cv-details">
-          <strong>BG Berta von Suttner (Schulschiff)</strong>
-          Vienna – with distinction
-        </div>
-      </div>
-    </div>
+    </section>
   </main>
-  <footer>
-    <p>&copy; 2025 Nikolaus Wimmer</p>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <p>&copy; 2026 Nikolaus Wimmer</p>
+      <p>External Lecturer, University of Vienna and Hochschule Burgenland</p>
+    </div>
   </footer>
 </body>
 </html>
-"""
